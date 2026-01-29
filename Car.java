@@ -1,7 +1,7 @@
 import java.awt.*;
 
 /**
- * Car.java — moving car actor for Exercise 2.2.
+ * Car.java — moving car actor
  *
  * THREAD-SAFETY SUMMARY:
  * - EACH CAR IMPLEMENTS Runnable AND RUNS ON ITS OWN THREAD SO RED/BLUE CARS MOVE IN PARALLEL.
